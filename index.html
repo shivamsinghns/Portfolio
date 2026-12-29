@@ -1,0 +1,1154 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#070709" />
+  <meta name="format-detection" content="telephone=no" />
+  <title>Shivam Singh — Prompt Engineer, AI Video Editor &amp; B.Tech CS</title>
+  <meta
+    name="description"
+    content="Portfolio of Shivam Singh — B.Tech Computer Science student, Prompt Engineer, and AI Video Editor in Noida, India. 200+ AI videos produced, 50% faster creative pipelines."
+  />
+  <meta name="author" content="Shivam Singh" />
+  <meta property="og:title" content="Shivam Singh — Prompt Engineer &amp; AI Video Editor" />
+  <meta
+    property="og:description"
+    content="At the intersection of AI cinema and computer science. 200+ AI videos produced, 50% workflow acceleration, Java &amp; DSA."
+  />
+  <meta property="og:type" content="website" />
+
+  <!-- Editorial & Technical Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle cinematic grain overlay -->
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- Top scroll progress rail -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Subtle custom desktop cursor -->
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="nav-shell">
+      <a href="#top" class="brand" aria-label="Shivam Singh Home">
+        <span class="brand-mark">SS</span>
+        <span class="brand-meta">
+          <span class="brand-name">Shivam Singh</span>
+          <span class="brand-role">AI × Cinema × CS</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#pipeline" class="nav-link">Pipeline</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#capabilities" class="nav-link">Skills</a>
+        <a href="#achievements" class="nav-link">Honors</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="timecode-pill" aria-label="Scroll position timecode" title="Cinema Scroll Timecode">
+          <span class="rec-dot" aria-hidden="true"></span>
+          <span id="liveTimecode">TC 00:00:00:00</span>
+        </div>
+
+        <button
+          class="icon-btn"
+          id="themeToggle"
+          type="button"
+          aria-label="Toggle color theme"
+          title="Toggle Dark / Light theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Let’s Talk</a>
+
+        <button
+          class="icon-btn mobile-menu-btn"
+          id="mobileMenuBtn"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <a href="#work" class="mobile-nav-link"><span>01</span> Selected Work</a>
+      <a href="#pipeline" class="mobile-nav-link"><span>02</span> Creative Pipeline</a>
+      <a href="#experience" class="mobile-nav-link"><span>03</span> Experience &amp; Education</a>
+      <a href="#capabilities" class="mobile-nav-link"><span>04</span> Skills &amp; Stack</a>
+      <a href="#achievements" class="mobile-nav-link"><span>05</span> Honors &amp; Languages</a>
+      <a href="#contact" class="mobile-nav-link"><span>06</span> Contact</a>
+    </nav>
+    <div class="mobile-drawer-footer">
+      <button type="button" class="btn btn-ghost btn-full" id="openResumeMobile">Open Resume View</button>
+      <a href="#contact" class="btn btn-primary btn-full">Start a Conversation</a>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- ==================== HERO ==================== -->
+    <section class="hero section">
+      <div class="hero-ambient" aria-hidden="true">
+        <div class="ambient-orb orb-amber"></div>
+        <div class="ambient-orb orb-cyan"></div>
+        <div class="hero-grid-lines"></div>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-copy">
+          <div class="status-badge reveal">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Introduction · Available for Opportunities · Noida, India</span>
+          </div>
+
+          <p class="hero-greeting reveal">Hello, I’m</p>
+
+          <h1 class="hero-title hero-name reveal">
+            <span class="name-first">SHIVAM</span>
+            <span class="name-last serif-accent">Singh</span>
+          </h1>
+
+          <p class="hero-tagline reveal">
+            B.Tech Computer Science <span class="tagline-sep">·</span> Prompt Engineer <span class="tagline-sep">&amp;</span> AI Video Editor
+          </p>
+
+          <p class="hero-lead reveal">
+            A results-driven CS student with <strong>7+ months</strong> of production experience
+            turning ideas and prompts into broadcast-ready stories. I’ve engineered
+            <strong>200+ AI videos</strong>, cut content turnaround by <strong>50%</strong>, and
+            build systematic solutions with Java &amp; Data Structures.
+          </p>
+
+          <div class="hero-actions reveal">
+            <a href="#work" class="btn btn-primary btn-lg">
+              <span>Explore Selected Work</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <button type="button" class="btn btn-ghost btn-lg" id="openResumeHero">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+              <span>Interactive Resume</span>
+            </button>
+          </div>
+
+          <div class="hero-meta-row reveal">
+            <div class="meta-chip">
+              <span class="meta-label">Currently</span>
+              <span class="meta-value">Inkpen Labs Pvt Ltd</span>
+            </div>
+            <div class="meta-divider" aria-hidden="true"></div>
+            <div class="meta-chip">
+              <span class="meta-label">Degree</span>
+              <span class="meta-value">B.Tech CS · PW IOI / MSU (2025–2029)</span>
+            </div>
+            <div class="meta-divider" aria-hidden="true"></div>
+            <div class="meta-chip">
+              <span class="meta-label">Core Tools</span>
+              <span class="meta-value">Veo · Runway · Kling · Premiere · Java</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Studio Portrait Monitor Frame -->
+        <aside class="hero-visual reveal" aria-label="Portrait of Shivam Singh">
+          <div class="monitor-frame portrait-frame" id="heroMonitor">
+            <div class="monitor-chrome">
+              <span class="chrome-tag">PORTRAIT · 01</span>
+              <span class="chrome-tag chrome-amber">SHIVAM SINGH</span>
+              <span class="chrome-tag chrome-live"><i class="live-dot"></i> ACTIVE</span>
+            </div>
+            <div class="monitor-viewport portrait-viewport">
+              <canvas id="heroCanvas" width="760" height="500" aria-hidden="true"></canvas>
+              <img
+                src="assets/profile-studio.png"
+                alt="Portrait photo of Shivam Singh — Prompt Engineer, AI Video Editor and B.Tech Computer Science student"
+                class="hero-portrait-img"
+              />
+              <div class="portrait-vignette" aria-hidden="true"></div>
+              <div class="viewfinder-overlay" aria-hidden="true">
+                <span class="vf-corner vf-tl"></span>
+                <span class="vf-corner vf-tr"></span>
+                <span class="vf-corner vf-bl"></span>
+                <span class="vf-corner vf-br"></span>
+                <div class="vf-caption">
+                  <span class="vf-mono">PROMPT ENGINEER &amp; AI FILMMAKER</span>
+                  <span class="vf-sub">NOIDA · IN</span>
+                </div>
+              </div>
+            </div>
+            <div class="monitor-footer">
+              <div class="monitor-spec">
+                <span>EXPERIENCE</span>
+                <strong>7+ Months</strong>
+              </div>
+              <div class="monitor-spec">
+                <span>TRACK</span>
+                <strong>B.Tech CS</strong>
+              </div>
+              <div class="monitor-spec">
+                <span>SPEEDUP</span>
+                <strong class="text-emerald">−50% Time</strong>
+              </div>
+              <div class="monitor-spec">
+                <span>OUTPUT</span>
+                <strong class="text-amber">200+ Cuts</strong>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Scroll cue -->
+      <a href="#metrics" class="scroll-cue" aria-label="Scroll to metrics">
+        <span>Scroll</span>
+        <span class="scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ==================== VERIFIED METRICS STRIP ==================== -->
+    <section class="metrics-strip" id="metrics" aria-label="Key verified highlights">
+      <div class="container">
+        <div class="metrics-grid">
+          <article class="metric-card reveal">
+            <span class="metric-index">01</span>
+            <div class="metric-value">
+              <span class="counter" data-target="200">200</span><span class="metric-suffix">+</span>
+            </div>
+            <p class="metric-label">AI videos generated for social media &amp; marketing campaigns</p>
+          </article>
+          <article class="metric-card reveal">
+            <span class="metric-index">02</span>
+            <div class="metric-value">
+              <span class="counter" data-target="50">50</span><span class="metric-suffix">%</span>
+            </div>
+            <p class="metric-label">Reduction in content creation time via optimised AI workflows</p>
+          </article>
+          <article class="metric-card reveal">
+            <span class="metric-index">03</span>
+            <div class="metric-value">
+              <span class="counter" data-target="7">7</span><span class="metric-suffix">+</span>
+            </div>
+            <p class="metric-label">Months of professional prompt engineering &amp; editing experience</p>
+          </article>
+          <article class="metric-card reveal">
+            <span class="metric-index">04</span>
+            <div class="metric-value">
+              <span class="counter" data-target="2">2</span><span class="metric-suffix">×</span>
+            </div>
+            <p class="metric-label">1st Place wins across Robotics &amp; AI Video competitions</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SELECTED WORK ==================== -->
+    <section class="section work-section" id="work">
+      <div class="container">
+        <div class="section-header">
+          <div class="reveal">
+            <p class="eyebrow">01 / Selected Work</p>
+            <h2 class="section-title">
+              Projects that pair <span class="serif-accent">storytelling</span> with engineering.
+            </h2>
+          </div>
+
+          <div class="filter-group reveal" role="tablist" aria-label="Filter projects">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Work</button>
+            <button type="button" class="filter-btn" data-filter="cinema" role="tab" aria-selected="false">AI Cinema</button>
+            <button type="button" class="filter-btn" data-filter="cv" role="tab" aria-selected="false">Computer Vision</button>
+            <button type="button" class="filter-btn" data-filter="production" role="tab" aria-selected="false">Production</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- FEATURED PROJECT 1: AI Cinematic Video Series -->
+          <article class="project-card project-card-wide reveal" data-category="cinema" data-project="ramayana">
+            <div class="project-visual visual-ramayana">
+              <!-- Interactive Before / After Color Grading Canvas Plate -->
+              <div class="grade-stage" id="gradeStage">
+                <div class="grade-layer grade-graded">
+                  <canvas id="cinemaCanvasGraded" width="960" height="520" aria-label="Color-graded cinematic temple sunrise visual"></canvas>
+                </div>
+                <div class="grade-layer grade-raw" id="gradeRawLayer">
+                  <canvas id="cinemaCanvasRaw" width="960" height="520" aria-label="Raw flat log visual before grading"></canvas>
+                </div>
+                <div class="grade-divider" id="gradeDivider" role="slider" tabindex="0" aria-label="Drag to compare raw log footage and final graded cinema output" aria-valuemin="0" aria-valuemax="100" aria-valuenow="64">
+                  <div class="grade-handle">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="m9 18-6-6 6-6"></path>
+                      <path d="m15 6 6 6-6 6"></path>
+                    </svg>
+                  </div>
+                </div>
+                <span class="grade-tag tag-raw">RAW LOG · GOOGLE VEO</span>
+                <span class="grade-tag tag-final">FINAL GRADE · PREMIERE PRO</span>
+              </div>
+              <div class="letterbox-top" aria-hidden="true"></div>
+              <div class="letterbox-bottom" aria-hidden="true"></div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-topline">
+                <span class="project-tag">AI Cinematic Series</span>
+                <span class="project-year">Google Veo · Premiere Pro</span>
+              </div>
+              <h3 class="project-title">Ling Puran &amp; Ramayana</h3>
+              <p class="project-desc">
+                Conceptualised and directed a spiritual cinematic series using Google Veo with
+                scene-by-scene prompts for culturally authentic visuals, completed with full
+                colour grading, audio syncing, and broadcast-quality transitions.
+              </p>
+              <div class="project-footer">
+                <div class="chip-row">
+                  <span class="chip">Google Veo</span>
+                  <span class="chip">Prompt Direction</span>
+                  <span class="chip">Colour Grading</span>
+                  <span class="chip">Audio Sync</span>
+                </div>
+                <div class="project-cta-group">
+                  <a
+                    href="https://drive.google.com/drive/folders/1W_17eeHO0oCds8s8j6vvxe53_ZbHhvcy"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-primary btn-sm drive-btn"
+                  >
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                    </svg>
+                    <span>Watch on Drive</span>
+                  </a>
+                  <button type="button" class="text-cta open-modal-btn" data-project="ramayana">
+                    Case Study
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17 17 7"></path>
+                      <path d="M7 7h10v10"></path>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- FEATURED PROJECT 2: Automated Traffic Management System -->
+          <article class="project-card reveal" data-category="cv" data-project="traffic">
+            <div class="project-visual visual-traffic">
+              <canvas id="trafficCanvas" width="760" height="460" aria-label="Interactive real-time computer vision traffic intersection simulation"></canvas>
+              <div class="hud-overlay">
+                <div class="hud-pill hud-live">
+                  <span class="hud-dot"></span>
+                  <span>CV DETECTION LIVE</span>
+                </div>
+                <button type="button" class="hud-toggle" id="toggleCvOverlay" title="Toggle Computer Vision bounding boxes">
+                  Hide Boxes
+                </button>
+              </div>
+              <div class="hud-bottom">
+                <div class="hud-stat">
+                  <span>N-S LANE</span>
+                  <strong id="nsCount">00</strong>
+                </div>
+                <div class="hud-stat">
+                  <span>E-W LANE</span>
+                  <strong id="ewCount">00</strong>
+                </div>
+                <div class="hud-stat">
+                  <span>SIGNAL</span>
+                  <strong id="signalState" class="text-emerald">NS GREEN</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-topline">
+                <span class="project-tag tag-cyan">Vibethon Hackathon</span>
+                <span class="project-year">Computer Vision · AI</span>
+              </div>
+              <h3 class="project-title">Automated Traffic Management System</h3>
+              <p class="project-desc">
+                Built an AI-powered system using real-time computer vision to dynamically adjust
+                traffic signal timings from live vehicle density, with a modular architecture
+                designed for city-scale deployment.
+              </p>
+              <div class="project-footer">
+                <div class="chip-row">
+                  <span class="chip">Computer Vision</span>
+                  <span class="chip">Vehicle Detection</span>
+                  <span class="chip">Adaptive Signals</span>
+                </div>
+                <button type="button" class="text-cta open-modal-btn" data-project="traffic">
+                  Case Study
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- FEATURED PROJECT 3: Inkpen Labs Production Engine -->
+          <article class="project-card reveal" data-category="production" data-project="inkpen">
+            <div class="project-visual visual-nle">
+              <div class="nle-suite">
+                <div class="nle-topbar">
+                  <span class="nle-title">INKPEN_MASTER_REEL_200PLUS.prproj</span>
+                  <span class="nle-badge">−50% TURNAROUND</span>
+                </div>
+                <div class="nle-preview-strip">
+                  <div class="reel-tile tile-1"><span>RUNWAY</span></div>
+                  <div class="reel-tile tile-2"><span>KLING</span></div>
+                  <div class="reel-tile tile-3"><span>PIKA</span></div>
+                  <div class="reel-tile tile-4"><span>AFTER FX</span></div>
+                </div>
+                <div class="nle-tracks">
+                  <div class="track-row">
+                    <span class="track-label">V2</span>
+                    <div class="track-lane">
+                      <span class="clip clip-amber" style="left:4%; width:32%;">Motion Titles</span>
+                      <span class="clip clip-amber" style="left:42%; width:26%;">LUT Grade</span>
+                      <span class="clip clip-amber" style="left:72%; width:24%;">End Card</span>
+                    </div>
+                  </div>
+                  <div class="track-row">
+                    <span class="track-label">V1</span>
+                    <div class="track-lane">
+                      <span class="clip clip-slate" style="left:2%; width:24%;">Scene 01 · Gen</span>
+                      <span class="clip clip-slate" style="left:28%; width:22%;">Scene 02 · Gen</span>
+                      <span class="clip clip-slate" style="left:52%; width:25%;">Scene 03 · Kling</span>
+                      <span class="clip clip-slate" style="left:79%; width:19%;">Outro Cut</span>
+                    </div>
+                  </div>
+                  <div class="track-row">
+                    <span class="track-label">A1</span>
+                    <div class="track-lane lane-audio" id="nleWaveform" aria-hidden="true"></div>
+                  </div>
+                  <div class="nle-playhead" id="nlePlayhead" aria-hidden="true"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-topline">
+                <span class="project-tag">Commercial Production</span>
+                <span class="project-year">Dec 2025 – Present</span>
+              </div>
+              <h3 class="project-title">200+ AI Video Production Pipeline</h3>
+              <p class="project-desc">
+                Engineered repeatable prompt frameworks and AI-assisted editing pipelines at
+                Inkpen Labs for social media and marketing campaigns — cutting delivery time by
+                up to 50% while maintaining cinematic consistency.
+              </p>
+              <div class="project-footer">
+                <div class="chip-row">
+                  <span class="chip">Runway</span>
+                  <span class="chip">Pika</span>
+                  <span class="chip">Kling</span>
+                  <span class="chip">Premiere Pro</span>
+                </div>
+                <button type="button" class="text-cta open-modal-btn" data-project="inkpen">
+                  Case Study
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== INTERACTIVE PIPELINE LAB ==================== -->
+    <section class="section pipeline-section" id="pipeline">
+      <div class="container">
+        <div class="section-header">
+          <div class="reveal">
+            <p class="eyebrow">02 / Workflow Architecture</p>
+            <h2 class="section-title">
+              Inside my <span class="serif-accent">prompt-to-cinema</span> pipeline.
+            </h2>
+          </div>
+
+          <div class="mode-switch reveal" role="group" aria-label="Compare production speed">
+            <button type="button" class="mode-btn active" data-mode="ai" aria-pressed="true">AI-Assisted (Mine)</button>
+            <button type="button" class="mode-btn" data-mode="manual" aria-pressed="false">Traditional Flow</button>
+          </div>
+        </div>
+
+        <div class="pipeline-shell reveal">
+          <!-- Interactive Stage Tabs -->
+          <div class="pipeline-steps" role="tablist" aria-label="Production stages">
+            <button type="button" class="step-tab active" data-step="0" role="tab" aria-selected="true">
+              <span class="step-num">01</span>
+              <span class="step-name">Scripting</span>
+              <span class="step-dur" data-ai="10%" data-manual="20%">10%</span>
+            </button>
+            <button type="button" class="step-tab" data-step="1" role="tab" aria-selected="false">
+              <span class="step-num">02</span>
+              <span class="step-name">Storyboarding</span>
+              <span class="step-dur" data-ai="15%" data-manual="25%">15%</span>
+            </button>
+            <button type="button" class="step-tab" data-step="2" role="tab" aria-selected="false">
+              <span class="step-num">03</span>
+              <span class="step-name">Prompt Design</span>
+              <span class="step-dur" data-ai="20%" data-manual="10%">20%</span>
+            </button>
+            <button type="button" class="step-tab" data-step="3" role="tab" aria-selected="false">
+              <span class="step-num">04</span>
+              <span class="step-name">AI Generation</span>
+              <span class="step-dur" data-ai="30%" data-manual="25%">30%</span>
+            </button>
+            <button type="button" class="step-tab" data-step="4" role="tab" aria-selected="false">
+              <span class="step-num">05</span>
+              <span class="step-name">Post-Production</span>
+              <span class="step-dur" data-ai="25%" data-manual="20%">25%</span>
+            </button>
+          </div>
+
+          <!-- Active Stage Inspector -->
+          <div class="pipeline-inspector" id="pipelineInspector">
+            <div class="inspector-main">
+              <div class="inspector-kicker">
+                <span id="stageIndex">STAGE 01 / 05</span>
+                <span class="stage-efficiency" id="stageEfficiency">Up to 50% faster end-to-end</span>
+              </div>
+              <h3 id="stageTitle">Scripting &amp; Client Brief Alignment</h3>
+              <p id="stageDescription">
+                Translating diverse client briefs into tight, beat-by-beat narrative scripts built
+                for social retention, visual clarity, and seamless downstream prompt translation.
+              </p>
+
+              <div class="stage-tools" id="stageTools">
+                <span class="tool-pill">Content Strategy</span>
+                <span class="tool-pill">Hook Architecture</span>
+                <span class="tool-pill">Pacing Sheets</span>
+              </div>
+
+              <div class="timeline-bar-wrap">
+                <div class="timeline-bar-labels">
+                  <span>Cumulative Turnaround Index</span>
+                  <strong id="turnaroundText">0.5× time (AI-Assisted Pipeline)</strong>
+                </div>
+                <div class="timeline-track">
+                  <div class="timeline-fill" id="timelineFill" style="width: 50%;"></div>
+                  <div class="timeline-baseline" aria-hidden="true"></div>
+                </div>
+                <div class="timeline-scale">
+                  <span>0%</span>
+                  <span>AI-Assisted Target (50%)</span>
+                  <span>Manual Baseline (100%)</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="inspector-code">
+              <div class="code-header">
+                <span class="code-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span id="codeFilename">brief_to_beats.spec</span>
+              </div>
+              <pre><code id="stageSnippet">// Beat 01 — Visual Hook (00:00 – 00:03)
+SUBJECT  : Monumental sandstone archway at dawn
+MOTION   : Slow push-in, 35mm anamorphic feel
+LIGHTING : Volumetric amber shafts through incense mist
+GOAL     : High-retention opening frame for campaign</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EXPERIENCE & EDUCATION ==================== -->
+    <section class="section career-section" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <div class="reveal">
+            <p class="eyebrow">03 / Background</p>
+            <h2 class="section-title">
+              Experience &amp; <span class="serif-accent">foundations</span>.
+            </h2>
+          </div>
+        </div>
+
+        <div class="career-grid">
+          <!-- Experience Column -->
+          <div class="career-column reveal">
+            <div class="column-head">
+              <h3>Work Experience</h3>
+              <span class="column-count">01 Role · Active</span>
+            </div>
+
+            <article class="exp-card">
+              <div class="exp-header">
+                <div>
+                  <span class="exp-badge">Current Role</span>
+                  <h4 class="exp-role">Prompt Engineer &amp; Video Editor</h4>
+                  <p class="exp-company">Inkpen Labs Pvt Ltd · Noida</p>
+                </div>
+                <span class="exp-date">Dec 2025 – Present</span>
+              </div>
+
+              <ul class="exp-list">
+                <li>
+                  Engineered and refined prompts for AI models (<strong>Runway, Pika, Kling</strong>),
+                  producing <strong>200+ high-quality AI videos</strong> for social media and
+                  marketing campaigns.
+                </li>
+                <li>
+                  Optimised prompt workflows and AI-assisted pipelines, reducing content creation
+                  time by up to <strong>50%</strong> and improving team output consistency.
+                </li>
+                <li>
+                  Edited and delivered professional video content using <strong>Adobe Premiere Pro</strong>
+                  and <strong>After Effects</strong>, maintaining cinematic quality across all deliverables.
+                </li>
+                <li>
+                  Collaborated on end-to-end content production — scripting, storyboarding, AI
+                  generation, editing, and final delivery — for diverse client briefs.
+                </li>
+              </ul>
+
+              <div class="chip-row">
+                <span class="chip">Runway</span>
+                <span class="chip">Pika</span>
+                <span class="chip">Kling</span>
+                <span class="chip">Premiere Pro</span>
+                <span class="chip">After Effects</span>
+                <span class="chip">Storyboarding</span>
+              </div>
+            </article>
+          </div>
+
+          <!-- Education Column -->
+          <div class="career-column reveal">
+            <div class="column-head">
+              <h3>Education</h3>
+              <span class="column-count">03 Milestones</span>
+            </div>
+
+            <div class="edu-timeline">
+              <article class="edu-item edu-item-primary">
+                <span class="edu-marker" aria-hidden="true"></span>
+                <div class="edu-top">
+                  <h4 class="edu-school">Medhavi Skills University / PW Institute of Innovation</h4>
+                  <span class="edu-date">2025 – 2029</span>
+                </div>
+                <p class="edu-degree">Bachelor of Technology – Computer Science</p>
+                <p class="edu-meta">SOT Batch 2025 · Core focus in Java, DSA &amp; OOP</p>
+              </article>
+
+              <article class="edu-item">
+                <span class="edu-marker" aria-hidden="true"></span>
+                <div class="edu-top">
+                  <h4 class="edu-school">12th Grade — Central Board of Secondary Education (CBSE)</h4>
+                  <span class="edu-date">Senior Sec.</span>
+                </div>
+                <p class="edu-degree">Non-Medical Stream</p>
+              </article>
+
+              <article class="edu-item">
+                <span class="edu-marker" aria-hidden="true"></span>
+                <div class="edu-top">
+                  <h4 class="edu-school">10th Grade — Central Board of Secondary Education (CBSE)</h4>
+                  <span class="edu-date">Secondary</span>
+                </div>
+                <p class="edu-degree">Secondary Education</p>
+              </article>
+            </div>
+
+            <!-- Languages Card nested neatly -->
+            <div class="languages-card">
+              <div class="lang-head">
+                <h4>Languages</h4>
+                <span class="column-count">Bilingual</span>
+              </div>
+              <div class="lang-grid">
+                <div class="lang-item">
+                  <strong>English</strong>
+                  <span>Professional Proficiency</span>
+                </div>
+                <div class="lang-item">
+                  <strong>Hindi</strong>
+                  <span>Native / Full Professional Proficiency</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS / CAPABILITIES BENTO ==================== -->
+    <section class="section capabilities-section" id="capabilities">
+      <div class="container">
+        <div class="section-header">
+          <div class="reveal">
+            <p class="eyebrow">04 / Capabilities</p>
+            <h2 class="section-title">
+              Tools, craft &amp; <span class="serif-accent">CS fundamentals</span>.
+            </h2>
+          </div>
+          <p class="section-subtitle reveal">
+            A dual-track stack uniting generative AI cinema production with structured software engineering foundations.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-wide reveal">
+            <div class="bento-icon icon-amber" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3z"></path>
+              </svg>
+            </div>
+            <div class="bento-meta">01 · Generative Media</div>
+            <h3>AI Video &amp; Image Generation</h3>
+            <p>
+              Model-specific prompting, camera motion control, visual continuity, and iterative
+              look development across leading generative video and image engines.
+            </p>
+            <div class="skill-cloud">
+              <span class="skill-pill">Runway</span>
+              <span class="skill-pill">Pika</span>
+              <span class="skill-pill">Kling</span>
+              <span class="skill-pill">Google Veo</span>
+              <span class="skill-pill">Midjourney</span>
+              <span class="skill-pill">Leonardo AI</span>
+              <span class="skill-pill">DALL·E 3</span>
+            </div>
+          </article>
+
+          <article class="bento-card reveal">
+            <div class="bento-icon icon-warm" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="M10 9l5 3-5 3V9z"></path>
+              </svg>
+            </div>
+            <div class="bento-meta">02 · Finishing Suite</div>
+            <h3>Video Editing &amp; Post-Production</h3>
+            <p>
+              Narrative pacing, colour grading, audio syncing, motion polish, and final mastering
+              across short-form and broadcast-style deliverables.
+            </p>
+            <div class="skill-cloud">
+              <span class="skill-pill">Adobe Premiere Pro</span>
+              <span class="skill-pill">After Effects</span>
+              <span class="skill-pill">CapCut</span>
+            </div>
+          </article>
+
+          <article class="bento-card reveal">
+            <div class="bento-icon icon-cyan" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <div class="bento-meta">03 · Engineering</div>
+            <h3>Programming &amp; CS Fundamentals</h3>
+            <p>
+              Systematic algorithmic problem-solving and clean object-oriented design built for
+              scalable tools and creative automation pipelines.
+            </p>
+            <div class="skill-cloud">
+              <span class="skill-pill">Java</span>
+              <span class="skill-pill">Data Structures &amp; Algorithms</span>
+              <span class="skill-pill">Object-Oriented Programming</span>
+            </div>
+          </article>
+
+          <article class="bento-card bento-wide reveal">
+            <div class="bento-icon icon-neutral" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+            </div>
+            <div class="bento-meta">04 · Direction &amp; Strategy</div>
+            <h3>Core Competencies</h3>
+            <p>
+              Connecting visual storytelling with repeatable systems — from initial storyboard
+              frames through social-first distribution and campaign consistency.
+            </p>
+            <div class="skill-cloud">
+              <span class="skill-pill">Prompt Engineering</span>
+              <span class="skill-pill">Storyboarding</span>
+              <span class="skill-pill">Content Strategy</span>
+              <span class="skill-pill">Social Media Management</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ACHIEVEMENTS ==================== -->
+    <section class="section achievements-section" id="achievements">
+      <div class="container">
+        <div class="section-header">
+          <div class="reveal">
+            <p class="eyebrow">05 / Recognition</p>
+            <h2 class="section-title">
+              First-place <span class="serif-accent">wins</span> across hardware &amp; AI film.
+            </h2>
+          </div>
+        </div>
+
+        <div class="trophy-grid">
+          <article class="trophy-card reveal">
+            <div class="trophy-glow" aria-hidden="true"></div>
+            <div class="trophy-top">
+              <span class="rank-badge">01 · FIRST PLACE</span>
+              <svg class="trophy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                <path d="M4 22h16"></path>
+                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+              </svg>
+            </div>
+            <h3>Robotics Competition</h3>
+            <p>
+              Awarded 1st Place for engineering precision, systems thinking, and real-world
+              problem solving under competitive conditions.
+            </p>
+          </article>
+
+          <article class="trophy-card trophy-amber reveal">
+            <div class="trophy-glow" aria-hidden="true"></div>
+            <div class="trophy-top">
+              <span class="rank-badge badge-amber">01 · FIRST PLACE</span>
+              <svg class="trophy-icon icon-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                <path d="M4 22h16"></path>
+                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+              </svg>
+            </div>
+            <h3>AI Video Challenge</h3>
+            <p>
+              Awarded 1st Place for creative direction, prompt craftsmanship, visual cohesion,
+              and polished cinematic post-production.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-shell reveal">
+          <div class="contact-info">
+            <p class="eyebrow">06 / Contact</p>
+            <h2 class="contact-title">
+              Let’s build something <span class="serif-accent">unforgettable</span>.
+            </h2>
+            <p class="contact-lead">
+              Available for AI video production collaborations, prompt engineering roles,
+              creative pipeline consulting, and software engineering internships.
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-row">
+                <div>
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:shivamsisodiya59@gmail.com" class="contact-value">shivamsisodiya59@gmail.com</a>
+                </div>
+                <button type="button" class="copy-btn" data-copy="shivamsisodiya59@gmail.com" aria-label="Copy email address">
+                  Copy
+                </button>
+              </div>
+
+              <div class="contact-row">
+                <div>
+                  <span class="contact-label">LinkedIn</span>
+                  <a href="https://linkedin.com/in/shivamsinghns" target="_blank" rel="noopener noreferrer" class="contact-value">
+                    linkedin.com/in/shivamsinghns
+                  </a>
+                </div>
+                <a href="https://linkedin.com/in/shivamsinghns" target="_blank" rel="noopener noreferrer" class="copy-btn">
+                  Open ↗
+                </a>
+              </div>
+
+              <div class="contact-row contact-row-static">
+                <div>
+                  <span class="contact-label">Location</span>
+                  <span class="contact-value">Noida, Uttar Pradesh, India</span>
+                </div>
+                <span class="tz-badge">IST (UTC+5:30)</span>
+              </div>
+            </div>
+          </div>
+
+          <form
+            class="contact-form"
+            id="contactForm"
+            action="https://formsubmit.co/shivamsisodiya59@gmail.com"
+            method="POST"
+            novalidate
+          >
+            <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="sr-honeypot" aria-hidden="true" />
+            <input type="hidden" name="_subject" value="New Portfolio Inquiry — Shivam Singh" />
+            <input type="hidden" name="_template" value="table" />
+
+            <div class="form-head">
+              <h3>Send a message</h3>
+              <p>Messages are delivered directly to Shivam’s email inbox.</p>
+            </div>
+
+            <div class="field-group">
+              <label for="senderName">Your Name</label>
+              <input id="senderName" name="name" type="text" placeholder="e.g. Rohan Verma" required autocomplete="name" />
+            </div>
+
+            <div class="field-group">
+              <label for="senderEmail">Email Address</label>
+              <input id="senderEmail" name="email" type="email" placeholder="you@company.com" required autocomplete="email" inputmode="email" />
+            </div>
+
+            <div class="field-group">
+              <label for="projectType">Topic</label>
+              <select id="projectType" name="topic">
+                <option value="AI Video Production">AI Video Production</option>
+                <option value="Prompt Engineering / Pipeline">Prompt Engineering / Pipeline</option>
+                <option value="Software / Internship Opportunity">Software / Internship Opportunity</option>
+                <option value="General Collaboration">General Collaboration</option>
+              </select>
+            </div>
+
+            <div class="field-group">
+              <label for="senderMessage">Message</label>
+              <textarea id="senderMessage" name="message" rows="4" placeholder="Tell me about the project, timeline, or role..." required></textarea>
+            </div>
+
+            <p class="form-error" id="formError" role="alert" hidden></p>
+
+            <button type="submit" class="btn btn-primary btn-lg btn-full" id="contactSubmitBtn">
+              <span id="contactSubmitLabel">Send Message</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+
+            <div class="form-success" id="formSuccess" role="status" hidden>
+              <strong>Message sent!</strong> Thank you for reaching out — it has been sent directly to
+              <code>shivamsisodiya59@gmail.com</code>.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark brand-mark-sm">SS</span>
+        <span>Shivam Singh · B.Tech CS, Prompt Engineer &amp; AI Video Editor</span>
+      </div>
+      <div class="footer-links">
+        <button type="button" class="footer-link-btn" id="openResumeFooter">Resume View</button>
+        <a href="https://linkedin.com/in/shivamsinghns" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:shivamsisodiya59@gmail.com">Email</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
+      <p class="footer-copy">© <span id="yearNow">2026</span> Shivam Singh. Built with precision in Noida, India.</p>
+    </div>
+  </footer>
+
+  <!-- ==================== PROJECT CASE STUDY MODAL ==================== -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <span class="modal-kicker" id="modalKicker">Case Study</span>
+          <h3 id="modalTitle">Project Title</h3>
+        </div>
+        <button type="button" class="icon-btn" id="closeProjectModal" aria-label="Close case study">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-content" id="modalContent"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-ghost btn-sm" id="prevProjectBtn">← Previous</button>
+        <button type="button" class="btn btn-primary btn-sm" id="nextProjectBtn">Next Project →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== PRINTABLE RESUME MODAL ==================== -->
+  <div class="modal-backdrop" id="resumeModal" role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle" aria-hidden="true">
+    <div class="modal-panel modal-resume">
+      <div class="modal-header no-print">
+        <div>
+          <span class="modal-kicker">Structured Summary</span>
+          <h3 id="resumeModalTitle">Shivam Singh — Resume</h3>
+        </div>
+        <div class="modal-header-actions">
+          <button type="button" class="btn btn-primary btn-sm" id="printResumeBtn">Print / Save PDF</button>
+          <button type="button" class="icon-btn" id="closeResumeModal" aria-label="Close resume view">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <article class="resume-sheet" id="resumeSheet">
+        <header class="rs-header">
+          <h2>SHIVAM SINGH</h2>
+          <p class="rs-headline">B.Tech Computer Science | Prompt Engineer &amp; AI Video Editor</p>
+          <p class="rs-contact">
+            shivamsisodiya59@gmail.com &nbsp;|&nbsp; Noida, Uttar Pradesh, India &nbsp;|&nbsp; linkedin.com/in/shivamsinghns
+          </p>
+        </header>
+
+        <section class="rs-section">
+          <h4>Objective</h4>
+          <p>
+            Results-driven B.Tech Computer Science student with 7+ months of professional experience
+            in prompt engineering and AI video production. Demonstrated ability to generate 200+ AI
+            videos and cut content creation time by 50% using advanced AI tools. Proficient in Java
+            and Data Structures &amp; Algorithms with a systematic approach to problem-solving.
+            Passionate about building scalable creative pipelines at the intersection of AI and
+            software development.
+          </p>
+        </section>
+
+        <section class="rs-section">
+          <h4>Education</h4>
+          <div class="rs-row">
+            <div>
+              <strong>Medhavi Skills University / PW Institute of Innovation</strong>
+              <p class="rs-sub">Bachelor of Technology – Computer Science | SOT Batch 2025</p>
+            </div>
+            <span class="rs-date">2025 – 2029</span>
+          </div>
+          <div class="rs-row">
+            <div>
+              <strong>12th Grade – Central Board of Secondary Education (CBSE)</strong>
+              <p class="rs-sub">Senior Secondary – Non-Medical Stream</p>
+            </div>
+          </div>
+          <div class="rs-row">
+            <div>
+              <strong>10th Grade – Central Board of Secondary Education (CBSE)</strong>
+              <p class="rs-sub">Secondary Education</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="rs-section">
+          <h4>Experience</h4>
+          <div class="rs-row">
+            <strong>Prompt Engineer &amp; Video Editor — Inkpen Labs Pvt Ltd, Noida</strong>
+            <span class="rs-date">Dec 2025 – Present</span>
+          </div>
+          <ul>
+            <li>Engineered and refined prompts for AI models (Runway, Pika, Kling), producing 200+ high-quality AI videos for social media and marketing campaigns.</li>
+            <li>Optimised prompt workflows and AI-assisted pipelines, reducing content creation time by up to 50% and improving team output consistency.</li>
+            <li>Edited and delivered professional video content using Adobe Premiere Pro and After Effects, maintaining cinematic quality across all deliverables.</li>
+            <li>Collaborated on end-to-end content production — scripting, storyboarding, AI generation, editing, and final delivery — for diverse client briefs.</li>
+          </ul>
+        </section>
+
+        <section class="rs-section">
+          <h4>Projects</h4>
+          <div class="rs-block">
+            <strong>Automated Traffic Management System — Vibethon Hackathon</strong>
+            <ul>
+              <li>Built an AI-powered system with real-time computer vision to dynamically control signal timings based on live vehicle density.</li>
+              <li>Achieved measurable reduction in congestion using vehicle detection and classification, with a modular architecture for city-scale deployment.</li>
+            </ul>
+          </div>
+          <div class="rs-block">
+            <strong>AI Cinematic Video Series — Ling Puran &amp; Ramayana</strong>
+            <ul>
+              <li>Conceptualised and directed a spiritual cinematic series using Google Veo with precise scene-by-scene prompts for culturally authentic visuals.</li>
+              <li>Handled full post-production in Adobe Premiere Pro — colour grading, audio syncing, and transitions — achieving broadcast-quality output.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="rs-section">
+          <h4>Skills</h4>
+          <ul>
+            <li><strong>AI Video &amp; Image Generation:</strong> Runway, Pika, Kling, Google Veo, Midjourney, Leonardo AI, DALL·E 3</li>
+            <li><strong>Video Editing &amp; Post-Production:</strong> Adobe Premiere Pro, After Effects, CapCut</li>
+            <li><strong>Programming &amp; CS Fundamentals:</strong> Java, Data Structures &amp; Algorithms, Object-Oriented Programming</li>
+            <li><strong>Core Competencies:</strong> Prompt Engineering, Storyboarding, Content Strategy, Social Media Management</li>
+          </ul>
+        </section>
+
+        <section class="rs-section rs-two-col">
+          <div>
+            <h4>Achievements</h4>
+            <ul>
+              <li>1st Place — Robotics Competition</li>
+              <li>1st Place — AI Video Challenge</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Languages</h4>
+            <ul>
+              <li>English – Professional Proficiency</li>
+              <li>Hindi – Native / Full Professional Proficiency</li>
+            </ul>
+          </div>
+        </section>
+      </article>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
